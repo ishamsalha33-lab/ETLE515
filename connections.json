@@ -1,0 +1,16 @@
+{
+  "http_source": {
+    "conn_type": "http",
+    "host": "http",
+    "schema": "http",
+    "port": 80
+  },
+  "dwh": {
+    "conn_type": "postgres",
+    "host": "dwh",
+    "port": 5432,
+    "login": "dwh",
+    "password": "dwh",
+    "schema": "dwh"
+  }
+}
